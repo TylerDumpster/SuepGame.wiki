@@ -1,4 +1,4 @@
-OK, so if you are installing this, you need some help!
+OK, so if you are reading this, you need some help!
 
 Easy, unzip the folder wherever you want. Then  double click "setup" follow the wizard, then boom, it should automatically launch! Otherwise, open the folder again, and there should be a .exe of the game you can launch.
 
